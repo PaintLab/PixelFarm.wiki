@@ -1,10 +1,5 @@
 
-
-from http://www.microsofttranslator.com/bv.aspx?from=ru&to=en&a=http://rsdn.ru/forum/life/5377743.flat
-
----
-
-
+from http://www.microsofttranslator.com/bv.aspx?from=ru&to=en&a=http://rsdn.ru/forum/life/5377743.flat 
 
 ![687474703a2f2f7777772e616e7469677261696e2e636f6d2f6d637365656d2f6d637365656d2e6a7067](https://user-images.githubusercontent.com/7447159/31748710-29aa2236-b49f-11e7-8e85-f389f6e0666c.jpg)
 
