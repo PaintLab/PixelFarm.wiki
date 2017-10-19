@@ -1,0 +1,233 @@
+Triangles 
+
+http://www.informit.com/articles/article.aspx?p=2111395&seqNum=2
+
+![opengl primitives](http://ptgmedia.pearsoncmg.com/images/chap3_9780321902924/elementLinks/03fig13.jpg)
+
+Romboid(Kite)
+
+https://en.wikipedia.org/wiki/Kite_(geometry)
+
+Curves
+
+http://visualcomputing.yonsei.ac.kr/papers/1997/compare.pdf
+
+Drawing Antialiased Line
+
+https://www.mapbox.com/blog/drawing-antialiased-lines/
+
+Colors
+
+http://www.poynton.com/notes/links/color-links.html
+
+Vectors
+
+http://farside.ph.utexas.edu/Books/Euclid/Elements.pdf
+
+https://www.topcoder.com/community/data-science/data-science-tutorials/geometry-concepts-line-intersection-and-its-applications/
+
+http://www.mathcentre.ac.uk/resources/uploaded/sigma-matrices8-2009-1.pdf
+
+https://www.mathsisfun.com/algebra/systems-linear-equations-matrices.html
+
+http://mathworld.wolfram.com/MatrixEquation.html
+
+SVG 
+
+https://svgwg.org/svg2-draft/painting.html
+
+
+Joinery
+
+https://woodworking.stackexchange.com/questions/474/what-is-the-difference-between-a-beveled-and-a-mitered-edge
+
+http://sbebuilders.blogspot.com/2013/09/hip-valley-roof-framing-example-1.html
+
+http://sbebuilders.blogspot.com/
+
+---
+ 
+Porter-Duff Composition:
+
+https://keithp.com/~keithp/porterduff/p253-porter.pdf
+
+https://de.wikipedia.org/wiki/Porter-Duff_Composition
+
+http://ssp.impulsetrain.com/porterduff.html
+
+---
+OpenGL ES 2.0
+
+https://www.khronos.org/opengles/sdk/docs/reference_cards/OpenGL-ES-2_0-Reference-card.pdf
+
+---
+
+OpenGL VBO
+
+https://www.opengl.org/discussion_boards/showthread.php/185088-Vertex-Array-Object-vs-Vertex-Buffer-Object
+
+https://www.khronos.org/opengl/wiki/Tutorial2:_VAOs,_VBOs,_Vertex_and_Fragment_Shaders_(C_/_SDL)
+
+http://www.songho.ca/opengl/gl_vbo.html
+
+---
+
+Vulkan APIs
+https://software.intel.com/en-us/articles/api-without-secrets-introduction-to-vulkan-part-1
+
+
+GLSL Blur Filter
+
+https://software.intel.com/en-us/blogs/2014/07/15/an-investigation-of-fast-real-time-gpu-based-image-blur-algorithms
+
+http://rastergrid.com/blog/2010/09/efficient-gaussian-blur-with-linear-sampling/
+
+http://www.geeks3d.com/20100909/shader-library-gaussian-blur-post-processing-filter-in-glsl/
+
+http://blog.db-in.com/all-about-opengl-es-2-x-part-2/
+
+http://webglfundamentals.org/webgl/lessons/webgl-image-processing-continued.html
+
+Pixel Layout in Little-Endian Machine
+
+http://stackoverflow.com/questions/8104461/pixelformat-format32bppargb-seems-to-have-wrong-byte-order
+
+>Pixel data is ARGB, 1 byte for alpha, 1 for red, 1 for green, 1 for blue. Alpha is the most significant byte, >blue is the least significant. On a little-endian machine, like yours and many others, the little end is >stored first so the byte order is bb gg rr aa. So 0 0 255 255 equals blue = 0, green = 0, red = 255, alpha = >255. That's red.
+
+>This endian-ness order detail disappears when you cast bd.Scan0 to an int* (pointer-to-integer) since integers >are stored little-endian as well.
+
+Signed Distance Field
+
+http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf
+
+http://http.developer.nvidia.com/GPUGems3/gpugems3_ch34.html
+
+https://www.eventbrite.com/engineering/its-2015-and-drawing-text-is-still-hard-webgl-threejs/
+
+https://github.com/libgdx/libgdx/wiki/Distance-field-fonts
+
+https://www.mapbox.com/blog/text-signed-distance-fields/
+
+http://forum.libcinder.org/#Topic/23286000001127007
+
+https://www.youtube.com/watch?v=CGZRHJvJYIg
+
+https://github.com/paulhoux/Cinder-Samples/tree/master/TextRendering
+
+Multi-channel signed distance field
+
+https://lambdacube3d.wordpress.com/2014/11/12/playing-around-with-font-rendering/
+
+http://computergraphics.stackexchange.com/questions/306/sharp-corners-with-signed-distance-fields-fonts
+
+https://github.com/Chlumsky/msdfgen
+
+http://www.codeproject.com/Articles/1002533/Antialiasing-with-a-Signed-Distance-Field
+
+
+GPU Text Rendering with Vector Texture
+
+http://wdobbie.com/post/gpu-text-rendering-with-vector-textures/
+>The previous two techniques(1) were based on taking the original glyph description, which is a list of bezier curves, and using the CPU to produce an image of it that can be consumed by the GPU. What if we let the GPU render from the original vector data?
+
+(1)= font atlas, pixel-based signed distance fields
+
+http://wdobbie.com/post/gpu-text-rendering-with-vector-textures-details/
+
+http://wdobbie.com/pdf/
+
+http://www.pouet.net/topic.php?which=9119
+
+https://twitter.com/adamjsimmons
+
+https://www.shadertoy.com/view/ltXSDB
+
+Scanline Rasterization
+
+http://josiahmanson.com/research/scanline_rasterization/scanline_rasterization.pdf
+
+Enable OpenGL ES Extensions
+
+https://www.khronos.org/registry/gles/extensions/OES/OES_standard_derivatives.txt
+
+https://github.com/AnalyticalGraphicsInc/cesium/issues/745
+
+https://developer.mozilla.org/en-US/docs/Web/API/OES_standard_derivatives
+
+https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Using_Extensions
+
+Draw Text
+
+http://jcgt.org/published/0002/01/04/paper.pdf
+
+http://www.antigrain.com/research/font_rasterization/
+
+http://iristech.co/fonts/
+
+http://iristech.co/font-focus/
+
+http://www.msr-waypoint.net/en-us/um/people/cloop/LoopBlinn05.pdf
+
+http://jcgt.org/published/0002/01/04/paper.pdf
+(Journal of Computer Graphics Techniques
+Higher Quality 2D Text Rendering
+Vol. 2, No. 1, 2013)
+
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.403.5191&rep=rep1&type=pdf
+(GPU-accelerated Path Rendering
+Mark J. Kilgard
+Jeff Bolz
+NVIDIA Corporation)
+
+http://prideout.net/blog/?p=22 (The Little Grasshopper Antialiased Cel Shading)
+
+http://computergraphics.stackexchange.com/questions/61/what-is-fwidth-and-how-does-it-work
+
+Glyph, GPU accelerated Font Rendering
+
+https://vimeo.com/83732058
+
+Microsoft Universal Shaping Engine
+
+https://www.microsoft.com/typography/OpenTypeDev/USE/intro.htm
+
+The Raster Tragedy at Low-Resolution Revisited
+
+http://www.beatstamm.com/Typography/index.htm
+
+DirectWrite Text Rendering in Firefox 6
+
+https://blog.mozilla.org/nattokirai/2011/08/11/directwrite-text-rendering-in-firefox-6/
+
+Manipulating colors in .NET - Part 1
+
+http://www.codeproject.com/Articles/19045/Manipulating-colors-in-NET-Part
+
+Race condition with static class
+
+http://stackoverflow.com/questions/9792163/race-condition-with-static-class/9792537#9792537
+
+https://ericlippert.com/2013/01/31/the-no-lock-deadlock/
+
+---
+Win32's Bitblt
+
+https://msdn.microsoft.com/en-us/library/windows/desktop/dd183402(v=vs.85).aspx
+
+--- 
+Host .net runtime
+
+https://github.com/dotnet/docs/tree/master/samples/core/hosting
+
+http://druss.co/2016/08/deploy-and-run-net-core-application-without-installed-runtime-self-contained-applications/
+
+---
+Google C++ style
+
+https://google.github.io/styleguide/cppguide.html
+
+--
+
+C++ Made Easier: The Rule of Three
+
+http://www.drdobbs.com/c-made-easier-the-rule-of-three/184401400
