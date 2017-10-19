@@ -8,7 +8,7 @@ from http://www.microsofttranslator.com/bv.aspx?from=ru&to=en&a=http://rsdn.ru/f
 _Maxim aka Šemanarev McSeem2, 1966-2013_
 
 
-_From: Andy77 Ниоткуда Date: 28.11.13 21:57 Score: 131 (60) +24 _
+_From: Andy77 Ниоткуда Date: 28.11.13 21:57 Score: 131 (60) +24_
 
 In Tuesday 26 November,
 at his home in Maryland at the age of 47 years died, 
