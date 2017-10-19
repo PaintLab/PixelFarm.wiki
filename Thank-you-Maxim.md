@@ -1,4 +1,4 @@
-He is the Agg Creator
+To **Maxim Šemanarev**
 ---
 
 from http://www.microsofttranslator.com/bv.aspx?from=ru&to=en&a=http://rsdn.ru/forum/life/5377743.flat 
