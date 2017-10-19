@@ -2,8 +2,7 @@
 
 from http://www.microsofttranslator.com/bv.aspx?from=ru&to=en&a=http://rsdn.ru/forum/life/5377743.flat
 
-https://camo.githubusercontent.com/1ee05384d73d18cb1cc248fc3adb78e92f6b098b/687474703a2f2f7777772e616e7469677261696e2e636f6d2f6d637365656d2f6d637365656d2e6a7067
-
+![687474703a2f2f7777772e616e7469677261696e2e636f6d2f6d637365656d2f6d637365656d2e6a7067](https://user-images.githubusercontent.com/7447159/31748710-29aa2236-b49f-11e7-8e85-f389f6e0666c.jpg)
 
     Maxim aka Šemanarev McSeem2, 1966-2013
 
