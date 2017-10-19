@@ -21,3 +21,9 @@ http://www.codeproject.com/Articles/31859/Draw-a-Smooth-Curve-through-a-Set-of-D
 5.Ramer–Douglas–Peucker algorithm
 
 http://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm
+
+from http://visualcomputing.yonsei.ac.kr/papers/1997/compare.pdf
+
+---
+[compare.pdf](https://github.com/prepare/PixelFarm-dev/files/939965/compare.pdf)
+
