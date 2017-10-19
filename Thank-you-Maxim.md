@@ -8,7 +8,7 @@ from http://www.microsofttranslator.com/bv.aspx?from=ru&to=en&a=http://rsdn.ru/f
 _Maxim aka Šemanarev McSeem2, 1966-2013_
 
 
-From: Andy77 Ниоткуда Date: 28.11.13 21:57 Score: 131 (60) +24 
+_From: Andy77 Ниоткуда Date: 28.11.13 21:57 Score: 131 (60) +24 _
 
 In Tuesday 26 November,
 at his home in Maryland at the age of 47 years died, 
@@ -33,7 +33,7 @@ from http://www.labri.fr/perso/nrougier/news/2013/11/26/MaximShemanarev.html
 
 Maxim Shemanarev 1966-2013
 
-Nov 26, 2013 • Nicolas P. Rougier scientific visualization
+_Nov 26, 2013 • Nicolas P. Rougier scientific visualization_
 
 Maxim Alekseevich Shemanarev, author of the antigrain geometry library has passed away on November 26th, 2013. >I did not know him personally, but I’ve been really amazed by his work on the antigrain geometry library. I’ve >never seen such a well programmed C++ library and the output quality of the generated graphics has never been >outdone (and I know what I’m talking about).
 
