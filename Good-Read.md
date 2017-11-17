@@ -231,3 +231,12 @@ https://google.github.io/styleguide/cppguide.html
 C++ Made Easier: The Rule of Three
 
 http://www.drdobbs.com/c-made-easier-the-rule-of-three/184401400
+
+
+----
+UI
+
+https://github.com/prepare/opendiagram
+
+
+https://github.com/prepare/Krypton
