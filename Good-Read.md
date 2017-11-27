@@ -240,3 +240,9 @@ https://github.com/prepare/opendiagram
 
 
 https://github.com/prepare/Krypton
+
+----
+
+http://burtleburtle.net/bob/hash/perfect.html
+
+
