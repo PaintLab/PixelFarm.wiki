@@ -245,4 +245,6 @@ https://github.com/prepare/Krypton
 
 http://burtleburtle.net/bob/hash/perfect.html
 
+---
 
+https://stackoverflow.com/questions/553244/programmatic-way-to-get-all-the-available-languages-in-satellite-assemblies
