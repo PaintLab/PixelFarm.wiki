@@ -248,3 +248,19 @@ http://burtleburtle.net/bob/hash/perfect.html
 ---
 
 https://stackoverflow.com/questions/553244/programmatic-way-to-get-all-the-available-languages-in-satellite-assemblies
+
+---
+ 
+Premultiplied alpha:
+
+https://microsoft.github.io/Win2D/html/PremultipliedAlpha.htm
+
+https://blogs.msdn.microsoft.com/shawnhar/2009/11/06/premultiplied-alpha/
+
+https://blogs.msdn.microsoft.com/shawnhar/2009/11/07/premultiplied-alpha-and-image-composition/
+
+https://gamedev.stackexchange.com/questions/129213/color-spaces-should-colors-be-converted-to-linear-color-before-applying-premult
+
+http://ssp.impulsetrain.com/gamma-premult.html
+
+
