@@ -263,4 +263,7 @@ https://gamedev.stackexchange.com/questions/129213/color-spaces-should-colors-be
 
 http://ssp.impulsetrain.com/gamma-premult.html
 
+---
+
+https://taylorpetrick.com/portfolio/webgl/convolution
 
