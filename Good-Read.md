@@ -267,3 +267,7 @@ http://ssp.impulsetrain.com/gamma-premult.html
 
 https://taylorpetrick.com/portfolio/webgl/convolution
 
+---
+CreateDIBSection function
+
+https://msdn.microsoft.com/en-us/library/windows/desktop/dd183494(v=vs.85).aspx
