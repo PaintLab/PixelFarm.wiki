@@ -299,3 +299,7 @@ http://cgg.mff.cuni.cz/projects/SkylightModelling/
 ---
 
 https://mattdesl.svbtle.com/
+
+https://mattdesl.svbtle.com/material-design-on-the-gpu
+
+http://www.angelcode.com/products/bmfont/
