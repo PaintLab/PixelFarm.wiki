@@ -271,3 +271,15 @@ https://taylorpetrick.com/portfolio/webgl/convolution
 CreateDIBSection function
 
 https://msdn.microsoft.com/en-us/library/windows/desktop/dd183494(v=vs.85).aspx
+
+--
+
+Chromium's GPU Accelerated Compositing in Chrome
+
+https://www.chromium.org/developers/design-documents/gpu-accelerated-compositing-in-chrome
+
+
+Chromium's slimming-paint
+
+https://www.chromium.org/blink/slimming-paint
+
