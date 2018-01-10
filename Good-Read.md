@@ -272,7 +272,7 @@ CreateDIBSection function
 
 https://msdn.microsoft.com/en-us/library/windows/desktop/dd183494(v=vs.85).aspx
 
---
+ 
 
 Chromium's GPU Accelerated Compositing in Chrome
 
@@ -283,3 +283,15 @@ Chromium's slimming-paint
 
 https://www.chromium.org/blink/slimming-paint
 
+---
+
+
+https://gamedev.stackexchange.com/questions/18777/how-do-i-implement-anti-aliasing-in-opengl
+
+http://www.iryoku.com/mlaa/
+
+http://www.iryoku.com/smaa/
+
+https://mattdesl.svbtle.com/drawing-lines-is-hard
+
+http://cgg.mff.cuni.cz/projects/SkylightModelling/
