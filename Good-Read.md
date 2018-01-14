@@ -70,6 +70,8 @@ https://www.khronos.org/opengl/wiki/Tutorial2:_VAOs,_VBOs,_Vertex_and_Fragment_S
 
 http://www.songho.ca/opengl/gl_vbo.html
 
+https://www.khronos.org/opengl/wiki/Vertex_Specification_Best_Practices
+
 ---
 
 Vulkan APIs
@@ -310,6 +312,4 @@ http://www.angelcode.com/products/bmfont/
 https://www.disneyanimation.com/technology/innovations/hyperion
 
 ---
-VBO
-
-https://www.khronos.org/opengl/wiki/Vertex_Specification_Best_Practices
+ 
