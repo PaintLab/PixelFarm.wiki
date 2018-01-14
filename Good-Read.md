@@ -308,3 +308,8 @@ http://www.angelcode.com/products/bmfont/
 
 ---
 https://www.disneyanimation.com/technology/innovations/hyperion
+
+---
+VBO
+
+https://www.khronos.org/opengl/wiki/Vertex_Specification_Best_Practices
