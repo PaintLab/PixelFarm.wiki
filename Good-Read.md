@@ -72,6 +72,8 @@ http://www.songho.ca/opengl/gl_vbo.html
 
 https://www.khronos.org/opengl/wiki/Vertex_Specification_Best_Practices
 
+https://developer.apple.com/library/content/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/TechniquesforWorkingwithVertexData/TechniquesforWorkingwithVertexData.html
+
 ---
 
 Vulkan APIs
