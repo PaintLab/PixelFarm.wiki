@@ -36,6 +36,8 @@ SVG
 
 https://svgwg.org/svg2-draft/painting.html
 
+https://www.w3.org/TR/css-writing-modes-3/
+
 
 Joinery
 
