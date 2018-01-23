@@ -32,6 +32,9 @@ https://www.mathsisfun.com/algebra/systems-linear-equations-matrices.html
 
 http://mathworld.wolfram.com/MatrixEquation.html
 
+
+
+
 SVG 
 
 https://svgwg.org/svg2-draft/painting.html
@@ -316,4 +319,5 @@ http://www.angelcode.com/products/bmfont/
 https://www.disneyanimation.com/technology/innovations/hyperion
 
 ---
+https://software.intel.com/en-us/blogs/2013/10/10/conservative-morphological-anti-aliasing-cmaa
  
