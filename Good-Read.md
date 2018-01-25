@@ -320,4 +320,14 @@ https://www.disneyanimation.com/technology/innovations/hyperion
 
 ---
 https://software.intel.com/en-us/blogs/2013/10/10/conservative-morphological-anti-aliasing-cmaa
+
+---
+gamma
+
+http://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/
+
+https://codelab.wordpress.com/2012/10/26/color-space-linearity-and-gamma-correction/
+
+https://gamedevelopment.tutsplus.com/articles/gamma-correction-and-why-it-matters--gamedev-14466
+
  
