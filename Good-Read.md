@@ -336,6 +336,6 @@ https://www.g-truc.net/post-0263.html
 
 https://jmonkeyengine.github.io/wiki/jme3/advanced/jme3_srgbpipeline.html
 
-
+https://www.w3.org/Graphics/Color/sRGB.html
 
  
