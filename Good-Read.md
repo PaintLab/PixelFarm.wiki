@@ -330,4 +330,7 @@ https://codelab.wordpress.com/2012/10/26/color-space-linearity-and-gamma-correct
 
 https://gamedevelopment.tutsplus.com/articles/gamma-correction-and-why-it-matters--gamedev-14466
 
+https://www.g-truc.net/post-0263.html
+
+https://jmonkeyengine.github.io/wiki/jme3/advanced/jme3_srgbpipeline.html
  
