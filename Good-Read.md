@@ -342,3 +342,6 @@ https://docs.microsoft.com/en-us/windows/uwp/gaming/port-from-opengl-es-2-0-to-d
 
 https://stackoverflow.com/questions/2508818/how-to-debug-a-glsl-shader
  
+
+
+https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/
