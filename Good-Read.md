@@ -345,3 +345,8 @@ https://stackoverflow.com/questions/2508818/how-to-debug-a-glsl-shader
 
 
 https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/
+
+---
+
+How a TV Works in Slow Motion - The Slow Mo Guys https://www.youtube.com/watch?v=3BJU2drrtCM
+
