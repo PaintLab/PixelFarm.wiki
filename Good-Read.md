@@ -353,3 +353,5 @@ How a TV Works in Slow Motion - The Slow Mo Guys https://www.youtube.com/watch?v
 ---
 
 https://docs.microsoft.com/en-us/cpp/ide/deploying-native-desktop-applications-visual-cpp
+
+https://blogs.msdn.microsoft.com/astebner/2010/10/20/mailbag-how-to-perform-a-silent-install-of-the-visual-c-2010-redistributable-packages/
