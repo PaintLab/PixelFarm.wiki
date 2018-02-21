@@ -350,3 +350,6 @@ https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-so
 
 How a TV Works in Slow Motion - The Slow Mo Guys https://www.youtube.com/watch?v=3BJU2drrtCM
 
+---
+
+https://docs.microsoft.com/en-us/cpp/ide/deploying-native-desktop-applications-visual-cpp
