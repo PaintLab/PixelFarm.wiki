@@ -359,5 +359,8 @@ https://blogs.msdn.microsoft.com/astebner/2010/10/20/mailbag-how-to-perform-a-si
 
 
 ---
+Curve Flattener
 
 http://tsunami.cis.usouthal.edu/~hain/general/Publications/Bezier/bezier%20cccg04%20paper.pdf
+
+http://antigrain.com/research/adaptive_bezier/
