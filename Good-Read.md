@@ -366,3 +366,8 @@ http://tsunami.cis.usouthal.edu/~hain/general/Publications/Bezier/bezier%20cccg0
 http://antigrain.com/research/adaptive_bezier/
 
 https://pdfs.semanticscholar.org/afa0/260d90f4976cb902d8fd0da1313f7c1b3b51.pdf
+
+---
+Splines
+
+https://www.tinaja.com/cubic01.shtml
