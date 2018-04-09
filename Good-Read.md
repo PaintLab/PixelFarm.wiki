@@ -371,3 +371,5 @@ https://pdfs.semanticscholar.org/afa0/260d90f4976cb902d8fd0da1313f7c1b3b51.pdf
 Splines
 
 https://www.tinaja.com/cubic01.shtml
+
+https://pomax.github.io/bezierinfo/en-GB/
