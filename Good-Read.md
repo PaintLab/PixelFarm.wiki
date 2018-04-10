@@ -388,7 +388,7 @@ https://wrf.ecse.rpi.edu/pmwiki/pmwiki.php
 --- 
 Image Tracing , Bitmap to Vector
 
-http://potrace.sourceforge.net/potrace.pdf , please note that the potrace implementation is GPL code!,
+http://potrace.sourceforge.net/potrace.pdf , please note that the original potrace implementation is GPL code!,
 (I just add potrace doc paper, not use/see the actual code.)
 
 
