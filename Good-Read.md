@@ -384,3 +384,11 @@ https://stackoverflow.com/questions/217578/how-can-i-determine-whether-a-2d-poin
 https://wrf.ecse.rpi.edu//Research/Short_Notes/pnpoly.html
 
 https://wrf.ecse.rpi.edu/pmwiki/pmwiki.php
+
+--- 
+Image Tracing , Bitmap to Vector
+
+http://potrace.sourceforge.net/potrace.pdf , please note that the potrace implementation is GPL code!,
+(I just add potrace doc paper, not use/see the actual code.)
+
+
