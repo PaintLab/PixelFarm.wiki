@@ -373,3 +373,14 @@ Splines
 https://www.tinaja.com/cubic01.shtml
 
 https://pomax.github.io/bezierinfo/en-GB/
+
+---
+Polygon HitTest
+
+https://stackoverflow.com/questions/217578/how-can-i-determine-whether-a-2d-point-is-within-a-polygon
+
+https://stackoverflow.com/questions/217578/how-can-i-determine-whether-a-2d-point-is-within-a-polygon
+
+https://wrf.ecse.rpi.edu//Research/Short_Notes/pnpoly.html
+
+https://wrf.ecse.rpi.edu/pmwiki/pmwiki.php
