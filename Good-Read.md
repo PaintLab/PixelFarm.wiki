@@ -393,4 +393,10 @@ http://potrace.sourceforge.net/potrace.pdf , please note that the original potra
 
 
 ---
+Debug Tips:
+
 https://github.com/SixLabors/Shapes/pull/43#issuecomment-390358702
+
+A Brief History of .NET Standard:
+
+https://blog.xamarin.com/history-dot-net-standard/?utm_source=vs_developer_news&utm_medium=referral
