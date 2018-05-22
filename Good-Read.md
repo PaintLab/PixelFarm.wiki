@@ -392,3 +392,5 @@ http://potrace.sourceforge.net/potrace.pdf , please note that the original potra
 (I just add potrace doc paper, I don't use/see the actual code.)
 
 
+---
+https://github.com/SixLabors/Shapes/pull/43#issuecomment-390358702
