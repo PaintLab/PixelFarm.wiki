@@ -1,4 +1,4 @@
-from https://github.com/prepare/vmware-svga/blob/master/doc/svga_interface.txt
+Not mine!, just a copy from https://github.com/prepare/vmware-svga/blob/master/doc/svga_interface.txt
 
 
 Copyright (C) 1999-2009 VMware, Inc.
