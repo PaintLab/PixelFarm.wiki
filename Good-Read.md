@@ -400,3 +400,8 @@ https://github.com/SixLabors/Shapes/pull/43#issuecomment-390358702
 A Brief History of .NET Standard:
 
 https://blog.xamarin.com/history-dot-net-standard/?utm_source=vs_developer_news&utm_medium=referral
+
+
+---
+Rasperi
+https://benosteen.wordpress.com/2012/04/27/using-opengl-es-2-0-on-the-raspberry-pi-without-x-windows/
