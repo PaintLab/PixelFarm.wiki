@@ -406,3 +406,8 @@ https://blog.xamarin.com/history-dot-net-standard/?utm_source=vs_developer_news&
 Using OpenGL ES 2.0 on the Raspberry Pi without X windows. 
 
 https://benosteen.wordpress.com/2012/04/27/using-opengl-es-2-0-on-the-raspberry-pi-without-x-windows/
+
+
+---
+
+http://www.reedbeta.com/blog/antialiasing-to-splat-or-not/
