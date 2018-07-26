@@ -411,3 +411,5 @@ https://benosteen.wordpress.com/2012/04/27/using-opengl-es-2-0-on-the-raspberry-
 ---
 
 http://www.reedbeta.com/blog/antialiasing-to-splat-or-not/
+
+https://stackoverflow.com/questions/14456809/apply-clippath-to-transformed-g-element
