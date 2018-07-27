@@ -415,3 +415,7 @@ http://www.reedbeta.com/blog/antialiasing-to-splat-or-not/
 https://stackoverflow.com/questions/14456809/apply-clippath-to-transformed-g-element
 
 https://www.sarasoueidan.com/blog/css-svg-clipping/
+
+---
+
+https://stackoverflow.com/questions/18333885/threadstatic-v-s-threadlocalt-is-generic-better-than-attribute
