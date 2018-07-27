@@ -418,4 +418,7 @@ https://www.sarasoueidan.com/blog/css-svg-clipping/
 
 ---
 
+
+http://www.albahari.com/threading/part2.aspx
+
 https://stackoverflow.com/questions/18333885/threadstatic-v-s-threadlocalt-is-generic-better-than-attribute
