@@ -427,3 +427,5 @@ https://stackoverflow.com/questions/18333885/threadstatic-v-s-threadlocalt-is-ge
 ---
 
 http://tylerbrooksdesigns.com/projects/icon-font/
+
+https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing
