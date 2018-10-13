@@ -309,6 +309,16 @@ http://cgg.mff.cuni.cz/projects/SkylightModelling/
 
 ---
 
+Adaptive Temporal Antialiasing (2018)
+
+https://casual-effects.com/research/Marrs2018Antialias/Marrs2018Antialias.pdf
+
+
+
+---
+
+
+
 https://mattdesl.svbtle.com/
 
 https://mattdesl.svbtle.com/material-design-on-the-gpu
