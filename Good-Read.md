@@ -441,3 +441,19 @@ https://stackoverflow.com/questions/18333885/threadstatic-v-s-threadlocalt-is-ge
 http://tylerbrooksdesigns.com/projects/icon-font/
 
 https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing
+
+
+---
+
+
+
+see some useful doc about gles3 =>
+
+http://www.realtimerendering.com/blog/webgl-2-new-features/
+
+https://github.com/shrekshao/MoveWebGL1EngineToWebGL2/blob/master/Move-a-WebGL-1-Engine-To-WebGL-2-Blog-1.md
+
+https://github.com/shrekshao/MoveWebGL1EngineToWebGL2/blob/master/Move-a-WebGL-1-Engine-To-WebGL-2-Blog-2.md
+
+
+https://developer.apple.com/library/archive/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/AdoptingOpenGLES3/AdoptingOpenGLES3.html
