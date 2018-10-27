@@ -462,7 +462,9 @@ https://www.khronos.org/registry/OpenGL/extensions/EXT/EXT_multisampled_render_t
 
 https://www.khronos.org/registry/OpenGL/extensions/APPLE/APPLE_framebuffer_multisample.txt
 
+https://learnopengl.com/Advanced-OpenGL/Anti-Aliasing
 
+https://learnopengl.com/Advanced-OpenGL/Framebuffers
 
 http://www.g-truc.net/
 
