@@ -1,5 +1,10 @@
 **The following article is NOT MINE!**
 
+**The following article is NOT MINE!**
+
+**The following article is NOT MINE!**
+
+
 I grab this from https://blog.mapbox.com/drawing-antialiased-lines-with-opengl-8766f34192dc
 
 
@@ -125,6 +130,10 @@ _Konstantin Käfer_
 Konstantin is an application developer at Mapbox. 
 
 ---
+
+**The above article is NOT MINE!**
+
+**The above article is NOT MINE!**
 
 **The above article is NOT MINE!**
 
