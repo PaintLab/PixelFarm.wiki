@@ -468,4 +468,12 @@ https://learnopengl.com/Advanced-OpenGL/Framebuffers
 
 http://www.g-truc.net/
 
+---
+sRGB
+
+https://en.wikipedia.org/wiki/SRGB
+
+https://www.pantone.com/the-srgb-color-space
+
+
 
