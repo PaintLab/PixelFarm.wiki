@@ -475,6 +475,8 @@ https://en.wikipedia.org/wiki/SRGB
 
 https://www.pantone.com/the-srgb-color-space
 
+https://www.g-truc.net/post-0263.html
+
 https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch24.html
 
 
