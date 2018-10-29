@@ -481,3 +481,4 @@ https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch24.html
 
 https://www.w3.org/Graphics/Color/sRGB.html
 
+http://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/
