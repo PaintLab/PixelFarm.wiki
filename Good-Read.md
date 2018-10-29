@@ -482,3 +482,18 @@ https://developer.nvidia.com/gpugems/GPUGems3/gpugems3_ch24.html
 https://www.w3.org/Graphics/Color/sRGB.html
 
 http://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/
+
+
+https://www.khronos.org/registry/OpenGL/extensions/EXT/EXT_texture_sRGB.txt
+
+ >  ...
+    Conventional texture formats assume a linear color space.  So for
+    a conventional internal texture format such as GL_RGB8, the 256
+    discrete values for each 8-bit color component map linearly and
+    uniformly to the [0,1] range.
+
+>    The sRGB color space is based on typical (non-linear) monitor
+    characteristics expected in a dimly lit office.  It has been
+    standardized by the International Electrotechnical Commission (IEC)
+    as IEC 61966-2-1. The sRGB color space roughly corresponds to 2.2
+    gamma correction. ...
