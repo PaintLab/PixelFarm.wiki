@@ -497,3 +497,6 @@ https://www.khronos.org/registry/OpenGL/extensions/EXT/EXT_texture_sRGB.txt
     standardized by the International Electrotechnical Commission (IEC)
     as IEC 61966-2-1. The sRGB color space roughly corresponds to 2.2
     gamma correction. ...
+
+
+https://bartwronski.com/2018/05/14/checkerboard-rendering-rotated-anti-aliasing-and-grid-frequencies/
