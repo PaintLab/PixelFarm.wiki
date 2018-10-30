@@ -500,3 +500,9 @@ https://www.khronos.org/registry/OpenGL/extensions/EXT/EXT_texture_sRGB.txt
 
 
 https://bartwronski.com/2018/05/14/checkerboard-rendering-rotated-anti-aliasing-and-grid-frequencies/
+
+
+---
+https://www.opengl.org/archives/resources/features/KilgardTechniques/oglpitfall/
+
+https://01.org/beignet/blogs/mkollaro/2017/how-modern-opengl-and-gpus-work
