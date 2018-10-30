@@ -506,3 +506,5 @@ https://bartwronski.com/2018/05/14/checkerboard-rendering-rotated-anti-aliasing-
 https://www.opengl.org/archives/resources/features/KilgardTechniques/oglpitfall/
 
 https://01.org/beignet/blogs/mkollaro/2017/how-modern-opengl-and-gpus-work
+
+https://stackoverflow.com/questions/25457323/how-to-rasterize-opengl-triangle-on-half-integer-pixels-centers
