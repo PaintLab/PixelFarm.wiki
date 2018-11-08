@@ -503,7 +503,82 @@ https://bartwronski.com/2018/05/14/checkerboard-rendering-rotated-anti-aliasing-
 
 
 ---
-https://www.opengl.org/archives/resources/features/KilgardTechniques/oglpitfall/
+from https://www.opengl.org/archives/resources/features/KilgardTechniques/oglpitfall/
+> 12. OpenGL's Lower Left Origin
+
+>Given a sheet of paper, people write from the top of the page to the bottom. The origin for writing text is at the upper left-hand margin of the page (at least in European languages). However, if you were to ask any decent math student to plot a few points on an X-Y graph, the origin would certainly be at the lower left-hand corner of the graph. Most 2D rendering APIs mimic writers and use a 2D coordinate system where the origin is in the upper left-hand corner of the screen or window (at least by default). On the other hand, 3D rendering APIs adopt the mathematically minded convention and assume a lower left-hand origin for their 3D coordinate systems.
+
+>If you are used to 2D graphics APIs, this difference of origin location can trip you up. When you specify 2D coordinates in OpenGL, they are generally based on a lower left-hand coordinate system. Keep this in mind when using glViewport, glScissor, glRasterPos2i, glBitmap, glTexCoord2f, glReadPixels, glCopyPixels, glCopyTexImage2D, glCopyTexSubImage2D, gluOrtho2D, and related routines.
+
+>Another common pitfall related to 2D rendering APIs having an upper left-hand coordinate system is that 2D image file formats start the image at the top scan line, not the bottom scan line. OpenGL assumes images start at the bottom scan line by default. If you do need to flip an image when rendering, you can use glPixelZoom(1,-1) to flip the image in the Y direction. Note that you can also flip the image in the X direction. Figure 4 demonstrates using glPixelZoom to flip an image.
+
+>Note that glPixelZoom only works when rasterizing image rectangles with glDrawPixels or glCopyPixels. It does not work with glBitmap or glReadPixels. Unfortunately, OpenGL does not provide an efficient way to read an image from the frame buffer into memory starting with the top scan line.
+---
+
+
+>13. Setting Your Raster Position to a Pixel Location
+
+>A common task in OpenGL programming is to render in window coordinates. This is often needed when overlaying text or blitting images onto codecise screen locations. Often having a 2D window coordinate system with an upper left-hand origin matching the window system's default 2D coordinate system is useful.
+
+>Here is code to configure OpenGL for a 2D window coordinate system with an upper left-hand origin where w and h are the window's width and height in pixels:
+
+    glViewport(0, 0, w, h);
+    glMatrixMode(GL_PROJECTION);
+    glLoadIdentity();
+    glOrtho(0, w, h, 0, -1, 1);
+    glMatrixMode(GL_MODELVIEW);
+    glLoadIdentity();
+
+>Note that the bottom and top parameters (the 3rd and 4th parameters) to glOrtho specify the window height as the top and zero as the bottom. This flips the origin to put the origin at the window's upper left-hand corner.
+
+>Now, you can safely set the raster position at a pixel position in window coordinates like this
+
+    glVertex2i(x, y);
+    glRasterPos2i(x, y);
+
+> One pitfall associated with setting up window coordinates is that switching to window coordinates involves loading both the modelview and projection matrices. If you need to "get back" to what was there before, use glPushMatrix and glPopMatrix (but remember the pitfall about assuming the projection matrix stack has more than two entries).
+
+>All this matrix manipulation can be a lot of work just to do something like place the raster position at some window coordinate. Brian Paul has implemented a freeware version of the OpenGL API called Mesa. Mesa implements an OpenGL extension called MESA_window_pos that permits direct efficient setting of the raster position without disturbing any other OpenGL state. The calls are:
+
+    glWindowPos4fMESA(x,y,z,w);
+    glWindowPos2fMESA(x,y)
+
+>Here is the equivalent implementation of these routines in unextended OpenGL:
+
+   void glWindowPos4fMESAemulate(GLfloat x,GLfloat y,GLfloat z,GLfloat w) {   GLfloat fx, fy;
+
+  /* Push current matrix mode and viewport attributes. */
+  glPushAttrib(GL_TRANSFORM_BIT | GL_VIEWPORT_BIT);
+
+    /* Setup projection parameters. */
+    glMatrixMode(GL_PROJECTION);
+    glPushMatrix();
+      glLoadIdentity();
+      glMatrixMode(GL_MODELVIEW);
+      glPushMatrix();
+        glLoadIdentity();
+        glDepthRange(z, z);
+        glViewport((int) x - 1, (int) y - 1, 2, 2);
+        /* Set the raster (window) position. */
+        fx = x - (int) x;
+        fy = y - (int) y;
+        glRasterPos4f(fx, fy, 0.0, w);
+      /* Restore matrices, viewport and matrix mode. */
+      glPopMatrix();
+    glMatrixMode(GL_PROJECTION);
+    glPopMatrix();
+  glPopAttrib();
+}
+
+void glWindowPos2fMESAemulate(GLfloat x, GLfloat y)
+{
+  glWindowPos4fMESAemulate(x, y, 0, 1);
+}
+
+Note all the extra work the emulation routines go through to ensure that no OpenGL state is disturbed in the process of setting the raster position. Perhaps commercial OpenGL vendors will consider implementing this extension.
+
+
+---
 
 https://01.org/beignet/blogs/mkollaro/2017/how-modern-opengl-and-gpus-work
 
