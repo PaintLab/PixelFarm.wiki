@@ -587,3 +587,6 @@ Note all the extra work the emulation routines go through to ensure that no Open
 https://01.org/beignet/blogs/mkollaro/2017/how-modern-opengl-and-gpus-work
 
 https://stackoverflow.com/questions/25457323/how-to-rasterize-opengl-triangle-on-half-integer-pixels-centers
+
+
+http://www.ntu.edu.sg/home/ehchua/programming/opengl/cg_basicstheory.html
