@@ -45,7 +45,7 @@ capabilities to virtual machines in a hardware-independent way.
 In its simplest form, the VMware SVGA Device can be used as a basic
 memory-mapped framebuffer. In this mode, the main advantage of
 VMware's SVGA device over alternatives like VBE is that the virtual
-machine can explicitly indicate which ares of the screen have changed
+machine can explicitly indicate which areas of the screen have changed
 by sending update rectangles through the device's command FIFO. This
 allows VMware products to avoid reading areas of the framebuffer which
 haven't been modified by the virtualized OS.
