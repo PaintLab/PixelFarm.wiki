@@ -590,3 +590,9 @@ https://stackoverflow.com/questions/25457323/how-to-rasterize-opengl-triangle-on
 
 
 http://www.ntu.edu.sg/home/ehchua/programming/opengl/cg_basicstheory.html
+
+---
+
+Text Layout 
+
+https://www.youtube.com/watch?v=QrNi9FmdlxY
