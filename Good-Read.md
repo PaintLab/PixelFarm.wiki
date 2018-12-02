@@ -596,3 +596,14 @@ http://www.ntu.edu.sg/home/ehchua/programming/opengl/cg_basicstheory.html
 Text Layout 
 
 https://www.youtube.com/watch?v=QrNi9FmdlxY
+
+
+---
+OpenGL Tess/ Winding Rule Type Note:
+
+![gluTess_winding_rule_type](https://user-images.githubusercontent.com/7447159/49345721-72320c80-f6bb-11e8-89f9-1f25aa574958.gif)
+
+
+from https://www.glprogramming.com/red/chapter11.html
+see more => http://what-when-how.com/opengl-programming-guide/polygon-tessellation-tessellators-and-quadrics-opengl-programming-part-2/
+
