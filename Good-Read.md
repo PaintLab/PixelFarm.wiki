@@ -618,3 +618,7 @@ https://medium.com/flutter-io/hummingbird-building-flutter-for-the-web-e687c2a02
 how-microsoft-rewrote-its-c-compiler-in-c-and-made-it-open-source
 
 https://medium.com/microsoft-open-source-stories/how-microsoft-rewrote-its-c-compiler-in-c-and-made-it-open-source-4ebed5646f98
+
+---
+COLORs
+https://digitalsynopsis.com/design/how-to-choose-good-color-combination/
