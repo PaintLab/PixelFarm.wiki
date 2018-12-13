@@ -614,3 +614,7 @@ Flutter
 
 https://medium.com/flutter-io/hummingbird-building-flutter-for-the-web-e687c2a023a8
 
+---
+how-microsoft-rewrote-its-c-compiler-in-c-and-made-it-open-source
+
+https://medium.com/microsoft-open-source-stories/how-microsoft-rewrote-its-c-compiler-in-c-and-made-it-open-source-4ebed5646f98
