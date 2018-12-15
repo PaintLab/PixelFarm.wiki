@@ -622,3 +622,9 @@ https://medium.com/microsoft-open-source-stories/how-microsoft-rewrote-its-c-com
 ---
 COLORs
 https://digitalsynopsis.com/design/how-to-choose-good-color-combination/
+
+---
+
+https://digitalsynopsis.com/design/graphic-designer-funny-memes/
+
+![four_views](https://user-images.githubusercontent.com/7447159/50043429-97a11c00-00a6-11e9-9424-ba2332e1c3d9.png)
