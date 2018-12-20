@@ -634,3 +634,8 @@ from https://digitalsynopsis.com/design/graphic-designer-funny-memes/
 Initializing-ANGLE-on-D3D11-Feature-Level-9
 
 https://github.com/Microsoft/angle/wiki/Initializing-ANGLE-on-D3D11-Feature-Level-9
+
+---
+
+https://github.com/Microsoft/angle/wiki/Getting-Good-Performance-From-ANGLE
+
