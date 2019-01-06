@@ -654,3 +654,5 @@ https://www.grasshopper3d.com/forum/topics/ramer-douglas-peucker-line-simplifica
 https://www.codeproject.com/Articles/18936/A-Csharp-Implementation-of-Douglas-Peucker-Line-Ap
 
 https://github.com/rohaanhamid/simplify-csharp
+
+https://stackoverflow.com/questions/10558299/visvalingam-whyatt-polyline-simplification-algorithm-clarification
