@@ -644,3 +644,13 @@ https://github.com/Microsoft/angle/wiki/Getting-Good-Performance-From-ANGLE
 Computing Offset Curves for Cubic Splines
 
 https://medium.com/@all2one/computing-offset-curves-for-cubic-splines-d3f968e5a2e0
+
+
+---
+Line simplification
+
+https://www.grasshopper3d.com/forum/topics/ramer-douglas-peucker-line-simplification-algorithm-on-c
+
+https://www.codeproject.com/Articles/18936/A-Csharp-Implementation-of-Douglas-Peucker-Line-Ap
+
+https://github.com/rohaanhamid/simplify-csharp
