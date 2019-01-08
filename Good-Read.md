@@ -656,3 +656,9 @@ https://www.codeproject.com/Articles/18936/A-Csharp-Implementation-of-Douglas-Pe
 https://github.com/rohaanhamid/simplify-csharp
 
 https://stackoverflow.com/questions/10558299/visvalingam-whyatt-polyline-simplification-algorithm-clarification
+
+---
+
+![bicubic](https://user-images.githubusercontent.com/7447159/50820877-6394e000-1360-11e9-8c1e-3448f4b86b04.png)
+
+from https://en.wikipedia.org/wiki/Bicubic_interpolation
