@@ -662,3 +662,6 @@ https://stackoverflow.com/questions/10558299/visvalingam-whyatt-polyline-simplif
 ![bicubic](https://user-images.githubusercontent.com/7447159/50820877-6394e000-1360-11e9-8c1e-3448f4b86b04.png)
 
 from https://en.wikipedia.org/wiki/Bicubic_interpolation
+
+
+https://medium.com/microsoft-open-source-stories/starting-the-net-open-source-revolution-e0268b02ac8a
