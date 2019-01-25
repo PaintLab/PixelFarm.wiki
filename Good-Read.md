@@ -665,3 +665,7 @@ from https://en.wikipedia.org/wiki/Bicubic_interpolation
 
 
 https://medium.com/microsoft-open-source-stories/starting-the-net-open-source-revolution-e0268b02ac8a
+
+---
+
+https://alistapart.com/article/finessing-fecolormatrix
