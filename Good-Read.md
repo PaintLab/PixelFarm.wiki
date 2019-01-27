@@ -671,3 +671,15 @@ https://medium.com/microsoft-open-source-stories/starting-the-net-open-source-re
 https://alistapart.com/article/finessing-fecolormatrix
 
 https://alistapart.com/article/braces-to-pixels
+
+---
+
+watercolor
+
+http://www.tylerlhobbs.com/writings/watercolor
+
+https://www.youtube.com/watch?v=5R9eywArFTE
+
+http://www.tylerlhobbs.com/writings
+
+https://tantsevov.wordpress.com/
