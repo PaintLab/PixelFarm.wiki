@@ -683,3 +683,7 @@ https://www.youtube.com/watch?v=5R9eywArFTE
 http://www.tylerlhobbs.com/writings
 
 https://tantsevov.wordpress.com/
+
+----
+
+https://software.intel.com/en-us/rendering-framework
