@@ -687,3 +687,5 @@ https://tantsevov.wordpress.com/
 ----
 
 https://software.intel.com/en-us/rendering-framework
+
+http://what-when-how.com/advanced-methods-in-computer-graphics/mathematical-preliminaries-advanced-methods-in-computer-graphics-part-1/
