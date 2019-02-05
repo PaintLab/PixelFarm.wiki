@@ -691,3 +691,5 @@ https://software.intel.com/en-us/rendering-framework
 http://what-when-how.com/advanced-methods-in-computer-graphics/mathematical-preliminaries-advanced-methods-in-computer-graphics-part-1/
 
 https://github.com/memononen/nanovg/issues/523
+
+https://github.com/servo/webrender/pull/1822
