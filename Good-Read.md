@@ -699,3 +699,5 @@ https://answers.unity.com/questions/383804/calculate-uv-coordinates-of-3d-point-
 https://codeplea.com/triangular-interpolation
 
 https://github.com/Pomax/bezierinfo/issues/44
+
+http://www.math.ucla.edu/~baker/149.1.02w/handouts/bb_bezier.pdf
