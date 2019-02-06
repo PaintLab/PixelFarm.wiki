@@ -697,3 +697,5 @@ https://github.com/servo/webrender/pull/1822
 https://answers.unity.com/questions/383804/calculate-uv-coordinates-of-3d-point-on-plane-of-m.html
 
 https://codeplea.com/triangular-interpolation
+
+https://github.com/Pomax/bezierinfo/issues/44
