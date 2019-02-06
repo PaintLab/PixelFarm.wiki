@@ -693,3 +693,7 @@ http://what-when-how.com/advanced-methods-in-computer-graphics/mathematical-prel
 https://github.com/memononen/nanovg/issues/523
 
 https://github.com/servo/webrender/pull/1822
+
+https://answers.unity.com/questions/383804/calculate-uv-coordinates-of-3d-point-on-plane-of-m.html
+
+https://codeplea.com/triangular-interpolation
