@@ -702,3 +702,6 @@ https://codeplea.com/triangular-interpolation
 https://github.com/Pomax/bezierinfo/issues/44
 
 http://www.math.ucla.edu/~baker/149.1.02w/handouts/bb_bezier.pdf
+
+
+http://www.quelsolaar.com/opengl_performance.txt
