@@ -707,3 +707,5 @@ http://www.math.ucla.edu/~baker/149.1.02w/handouts/bb_bezier.pdf
 http://www.quelsolaar.com/opengl_performance.txt
 
 https://stackoverflow.com/questions/18550226/images-and-mask-in-opengl-es-2-0
+
+https://arm-software.github.io/opengl-es-sdk-for-android/index.html
