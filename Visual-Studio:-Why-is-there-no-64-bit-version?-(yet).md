@@ -4,6 +4,11 @@ I copy it from https://blogs.msdn.microsoft.com/ricom/2009/06/10/visual-studio-w
 
 ---
 
+Rico Mariani's Performance Tidbits 
+---
+_Implying no warranties and conferring no rights: "AS IS" since 1988_
+
+
 
 Visual Studio: Why is there no 64 bit version? (yet)
 ---
