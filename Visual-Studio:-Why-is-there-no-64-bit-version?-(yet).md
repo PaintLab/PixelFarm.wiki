@@ -8,7 +8,7 @@ I copy it from https://blogs.msdn.microsoft.com/ricom/2009/06/10/visual-studio-w
 Visual Studio: Why is there no 64 bit version? (yet)
 ---
  
-ricomricom 
+ricom
 
 June 10, 200985	
  
