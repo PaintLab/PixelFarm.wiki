@@ -715,3 +715,5 @@ https://arm-software.github.io/opengl-es-sdk-for-android/index.html
 A* 
 
 http://gigi.nullneuron.net/gigilabs/a-pathfinding-example-in-c/
+
+https://www.raywenderlich.com/3016-introduction-to-a-pathfinding
