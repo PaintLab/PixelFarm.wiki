@@ -727,3 +727,6 @@ https://www.codeproject.com/Articles/559385/Custom-Controls-in-Win32-API-The-Bas
 ---
 
 http://www.pbr-book.org/
+
+
+https://hbfs.wordpress.com/page/1/
