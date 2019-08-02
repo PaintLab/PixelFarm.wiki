@@ -733,3 +733,14 @@ https://hbfs.wordpress.com/page/1/
 
 ---
 https://preshing.com/20120612/an-introduction-to-lock-free-programming/
+
+https://docs.microsoft.com/en-us/windows/win32/dxtecharts/lockless-programming
+
+http://benbowen.blog/post/cmmics_i/
+
+http://benbowen.blog/post/cmmics_ii/
+
+http://benbowen.blog/post/cmmics_iii/
+
+http://benbowen.blog/post/cmmics_iv/
+
