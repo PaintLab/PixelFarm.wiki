@@ -730,3 +730,6 @@ http://www.pbr-book.org/
 
 
 https://hbfs.wordpress.com/page/1/
+
+---
+https://preshing.com/20120612/an-introduction-to-lock-free-programming/
