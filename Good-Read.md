@@ -748,4 +748,11 @@ http://benbowen.blog/post/cmmics_iii/
 
 http://benbowen.blog/post/cmmics_iv/
 
+---
 
+But what is a Fourier series
+
+https://www.youtube.com/watch?v=spUNpyF58BY
+
+
+https://www.youtube.com/watch?v=r6sGWTCMz2k
