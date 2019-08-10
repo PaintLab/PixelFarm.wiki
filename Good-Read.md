@@ -11,6 +11,9 @@ https://en.wikipedia.org/wiki/Kite_(geometry)
 Curves
 
 http://visualcomputing.yonsei.ac.kr/papers/1997/compare.pdf
+https://www.youtube.com/watch?v=2HvH9cmHbG4
+
+
 
 Drawing Antialiased Line
 
@@ -743,4 +746,5 @@ http://benbowen.blog/post/cmmics_ii/
 http://benbowen.blog/post/cmmics_iii/
 
 http://benbowen.blog/post/cmmics_iv/
+
 
