@@ -24,6 +24,8 @@ Colors
 
 http://www.poynton.com/notes/links/color-links.html
 
+Beginning Graphic Design: Color => https://www.youtube.com/watch?v=_2LLXnUdUIc
+
 Vectors
 
 http://farside.ph.utexas.edu/Books/Euclid/Elements.pdf
