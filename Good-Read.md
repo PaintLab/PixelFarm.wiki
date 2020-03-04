@@ -139,6 +139,8 @@ https://github.com/Chlumsky/msdfgen
 
 http://www.codeproject.com/Articles/1002533/Antialiasing-with-a-Signed-Distance-Field
 
+http://www.numb3r23.net/2015/08/17/using-fwidth-for-distance-based-anti-aliasing/
+
 
 GPU Text Rendering with Vector Texture
 
