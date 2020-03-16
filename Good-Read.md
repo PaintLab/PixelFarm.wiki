@@ -764,3 +764,8 @@ https://www.youtube.com/watch?v=r6sGWTCMz2k
 ---
 
 https://alain.xyz/blog/comparison-of-modern-graphics-apis
+
+---
+
+GL blend
+https://apoorvaj.io/alpha-compositing-opengl-blending-and-premultiplied-alpha/
