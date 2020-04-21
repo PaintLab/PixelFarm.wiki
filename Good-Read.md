@@ -769,3 +769,6 @@ https://alain.xyz/blog/comparison-of-modern-graphics-apis
 
 GL blend
 https://apoorvaj.io/alpha-compositing-opengl-blending-and-premultiplied-alpha/
+
+---
+https://support.microsoft.com/en-au/help/814472/you-receive-linker-warnings-when-you-build-managed-extensions-for-c-dl
